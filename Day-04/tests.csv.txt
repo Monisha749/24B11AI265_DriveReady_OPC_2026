@@ -1,0 +1,8 @@
+question,must_include
+How much is one fruit salad?,80
+What is the price of 2 fruit salads?,160
+How much are 3 protein smoothies?,360
+Is paneer sandwich available?,available
+Do you sell veg burgers?,not available
+What is the price of 2 sprouts salads?,140
+Can I order 5 vegetable salads?,available

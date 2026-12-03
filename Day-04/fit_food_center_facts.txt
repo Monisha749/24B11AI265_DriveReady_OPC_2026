@@ -1,0 +1,28 @@
+
+FIT FOOD CENTER
+
+ABOUT:
+Fit Food Center provides healthy and tasty food options.
+
+MENU AND PRICES:
+Fruit Salad - Rs 80
+Sprouts Salad - Rs 70
+Paneer Sandwich - Rs 100
+Vegetable Salad - Rs 90
+Protein Smoothie - Rs 120
+
+ORDER INFORMATION:
+Customers can order one or multiple food items.
+The total price depends on the item price and quantity.
+Orders can be recorded in Google Sheets.
+
+AVAILABLE SERVICES:
+Customers can check food availability.
+Customers can calculate prices.
+Customers can place food orders.
+
+IMPORTANT RULES:
+Never provide incorrect prices.
+Never confirm an unavailable food item.
+Always check the menu before confirming an item.
+Ask for missing customer details before saving an order.
